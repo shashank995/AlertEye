@@ -1,0 +1,17 @@
+# Web Framework
+Flask==3.0.2
+
+# Firebase Admin SDK (for Android Push Notifications)
+firebase-admin==6.5.0
+
+# SMS Provider (for no-internet alerts)
+twilio==9.0.0
+
+# Environment Variable Management (Optional but recommended)
+python-dotenv==1.0.1
+
+# IP Geolocation for including server coordinates in alerts
+geocoder==1.38.1
+
+# Server Production (Recommended over Flask's built-in server)
+gunicorn==21.2.0

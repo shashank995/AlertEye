@@ -1,0 +1,34 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="0"
+        android:translateY="0">
+        <!-- Outer Circle -->
+        <path
+            android:fillColor="#000000"
+            android:pathData="M54,12 A42,42 0 1,0 54,96 A42,42 0 1,0 54,12 M54,18 A36,36 0 1,1 54,90 A36,36 0 1,1 54,18" />
+
+        <!-- Camera Body -->
+        <path
+            android:fillColor="#000000"
+            android:pathData="M35,45 L70,30 L78,48 L43,63 Z" />
+
+        <!-- Sunshield -->
+        <path
+            android:fillColor="#000000"
+            android:pathData="M30,50 L70,30 C72,28 75,28 77,30 L85,45 L40,65 Z" />
+
+        <!-- Lens Area -->
+        <path
+            android:fillColor="#000000"
+            android:pathData="M70,30 L80,35 L80,55 L70,50 Z" />
+
+        <!-- Mount -->
+        <path
+            android:fillColor="#000000"
+            android:pathData="M45,60 L45,75 L40,75 L40,78 L55,78 L55,75 L50,75 L50,62 Z" />
+    </group>
+</vector>

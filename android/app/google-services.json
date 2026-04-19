@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "345142232537",
+    "project_id": "alerteye-7f2c9",
+    "storage_bucket": "alerteye-7f2c9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:345142232537:android:5999b7eefd7c68e31a05c8",
+        "android_client_info": {
+          "package_name": "com.aidetect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBY4ix0uUf0i4m3e4_wlyPj5V0M22x-1WM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

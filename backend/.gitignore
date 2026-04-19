@@ -1,0 +1,6 @@
+.env
+.venv/
+firebase_key.json
+registered_devices.json
+__pycache__/
+*.pyc

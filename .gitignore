@@ -1,0 +1,24 @@
+# Python & VS Code
+__pycache__/
+*.py[cod]
+*.class
+venv/
+.env
+.vscode/
+
+# AI Models & Datasets
+*.pt
+*.onnx
+runs/
+datasets/
+
+# Android Studio
+*.iml
+.gradle/
+local.properties
+.idea/
+.sdk/
+build/
+captures/
+.externalNativeBuild/
+.cxx/

@@ -1,0 +1,14 @@
+# --- Computer Vision & AI ---
+ultralytics>=8.2.0
+torch>=2.2.0
+opencv-python>=4.9.0
+
+# --- Backend & API Framework ---
+Flask==3.0.2
+gunicorn==21.2.0
+python-dotenv==1.0.1
+
+# --- Communication & Alerts ---
+requests>=2.31.0
+firebase-admin==6.5.0
+twilio==9.0.0

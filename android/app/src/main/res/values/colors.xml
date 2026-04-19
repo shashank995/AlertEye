@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Backgrounds -->
+    <color name="bg_primary">#0B0E11</color>
+    <color name="bg_surface">#15181D</color>
+    <color name="bg_input">#0D1014</color>
+    <color name="bg_card">#15181D</color>
+
+    <!-- Accents -->
+    <color name="accent_blue_start">#9DAAF2</color>
+    <color name="accent_blue_end">#2042D9</color>
+    <color name="accent_blue_text">#BDC7FF</color>
+    <color name="accent_green">#4CAF50</color>
+    <color name="accent_red">#FF5252</color>
+    <color name="accent_red_dim">#33FF5252</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8A8D91</color>
+    <color name="text_hint">#404347</color>
+
+    <!-- Borders -->
+    <color name="border">#23272D</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- State list for input stroke -->
+    <color name="input_stroke_default">#23272D</color>
+    <color name="input_stroke_focused">#9DAAF2</color>
+</resources>

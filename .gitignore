@@ -1,24 +1,56 @@
-# Python & VS Code
+# macOS
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+*.iml
+
+# Python
 __pycache__/
 *.py[cod]
-*.class
+*.pyo
+*.pyd
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Python virtual environments
 venv/
+.venv/
+env/
+
+# Local environment / secrets
 .env
-.vscode/
+.env.*
+*.key
+backend/firebase_key.json
+backend/registered_devices.json
 
-# AI Models & Datasets
-*.pt
-*.onnx
-runs/
-datasets/
-
-# Android Studio
-*.iml
+# Android / Gradle
 .gradle/
 local.properties
-.idea/
-.sdk/
 build/
 captures/
 .externalNativeBuild/
 .cxx/
+android/.gradle/
+android/build/
+android/app/build/
+
+# ML models, runs, and generated inference outputs
+*.pt
+*.onnx
+*.engine
+*.tflite
+*.ckpt
+*.h5
+runs/
+incident_frames/
+backend/incident_frames/
+detection/incident_frames/
+
+# Logs and runtime artifacts
+*.log
+*.tmp
